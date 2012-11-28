@@ -1,0 +1,12 @@
+==Components==
+The hackerling circuit has these cool components/features:
+*4 buttons
+*a switch
+*a pot with a knob
+*a temperature sensor
+*a LCD display
+*a bargraph (10 LEDs)
+*a 4-pole dip switch
+*a buzzer
+*2 IR LEDs
+*1 IR reciever
