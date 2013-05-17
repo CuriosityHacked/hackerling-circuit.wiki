@@ -1,0 +1,6 @@
+Welcome to the hackerling-circuit wiki!
+
+Some things to note:
+*[[Versions]]
+*[[How to get a circuit]]
+*[[Getting Started]]
