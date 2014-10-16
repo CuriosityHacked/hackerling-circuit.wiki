@@ -1,6 +1,7 @@
 # Steps 1 & 2: Arduino Headers
 
-<img align="left" alt="" height="100" src="http://www.hackersource.net/sites/default/files/styles/small/public/header_symbol.png?itok=2gOuFScA" width="87" />
+<img alt="" height="533" id="irc_mi" src="http://www.instructables.com/files/deriv/FZ0/5SN7/H05NT26I/FZ05SN7H05NT26I.LARGE.jpg" width="711" />
+
 
 The first step in making an Arduino shield is to allow it to connect to the Arduino.
 Since the Hackerling Shield comes with an Accelerometer pre-installed, you should be able to start using your shield as soon as you connect it! You will have the opportunity to program your Arduino after every stage of the assembly, or every 1 to 4 steps. Be sure to check out the program tab on every stage!
