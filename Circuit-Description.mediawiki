@@ -15,6 +15,7 @@ The Hackerling Circuit has these cool components/features:
 *a buzzer
 *2 IR LEDs
 *1 IR reciever
+*1 green LED
 *an accelerometer
 These are additional features that don't require extra components (besides a header)
 *servo output header (three pin, standard servo config)
