@@ -1,4 +1,4 @@
-| Steps |Quantity |Description |Part |Photo
+| Used In Steps |Quantity |Description |Part |Photo
 |-------|---------|------------|-----|------
 |  |1 |Circuit Board |Hackerling Circuit |[![](https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/PartsAndSteps/HC_Board.jpg)](https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/PartsAndSteps/HC_Board.jpg)
 |  |  |  |with prepopulated Accelerometer |[![](https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/PartsAndSteps/HC_accel.jpg)](https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/PartsAndSteps/HC_accel.jpg)
