@@ -1,8 +1,0 @@
-==Arduino reference==
-*[http://sketchup.google.com/3dwarehouse/cldetails?mid=c8de1959a02f8e6993c0d33428079521 Uno Cad Files]
-*[https://www.adafruit.com/products/50 Adafruit product page]
-*[http://arduino.cc/en/Main/ArduinoBoardUno Arduino's page]
-
-==similar designs==
-*[http://learn.adafruit.com/rgb-lcd-shield Adafruit's lcd shield]
-**We are using the same LCD and the port expander
