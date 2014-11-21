@@ -1,6 +1,6 @@
 <h1 dir="ltr">Hackerling Circuit Test Checklist</h1>
 
-Programs available in the [code repo](https://github.com/CuriosityHacked/hackerling-circuit/software)
+Programs available in the [code repo](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software)
 
 <h2 dir="ltr">Test the Arduino</h2> <p dir="ltr">&#x2610;Computer detects Arduino and successfully uploads program</p>
 #
