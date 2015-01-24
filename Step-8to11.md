@@ -8,7 +8,7 @@
    * Step 11: Bargraph LED Array
 
 # 
-# 16 pin IO Expande [[http://www.hackersource.net/node/265][r]]
+# 16 pin IO Expander [[http://www.hackersource.net/node/265]]
 
 ## This Part:
 
