@@ -1,4 +1,4 @@
-# 100 Ohm [[http://www.hackersource.net/node/271][Resistor Array]]
+# 100 Ohm Resistor Array <a href="http://www.hackersource.net/node/271" title="100 Ohm Resistor Array">[[http://www.hackersource.net/node/271]]
 
 ## About Resistor Arrays
 
@@ -12,7 +12,7 @@ A resistor array is a bunch of resistors all in one package.
 
 # [[http://www.hackersource.net/node/264][DIP Switch]]
 
-## About DIP Switchs
+## About DIP Switches
 
 <img alt="" height="100" src="http://www.hackersource.net/sites/default/files/styles/small/public/dipswitchsymbol.png?itok=xc-42DaJ" width="234" />
 
