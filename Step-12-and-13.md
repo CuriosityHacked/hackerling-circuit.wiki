@@ -1,4 +1,4 @@
-# 100 Ohm Resistor Array <a href="http://www.hackersource.net/node/271" title="100 Ohm Resistor Array">
+# <a href="http://www.hackersource.net/node/271" title="100 Ohm Resistor Array">100 Ohm Resistor Array</a>
 
 ## About Resistor Arrays
 
