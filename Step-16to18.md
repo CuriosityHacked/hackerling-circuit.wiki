@@ -78,6 +78,6 @@ A photodetector is a general term for a sensor that detects light. Here are the 
 # Testing The Components
 <br/>
 
-(See the test procedure after Steps 19-20, LED IR
+(See the test procedure after Steps 19-20, IR LEDs. The IR LEDs don't need to be installed to test the IR Receiver.)
 
 
