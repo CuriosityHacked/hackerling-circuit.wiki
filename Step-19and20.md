@@ -35,6 +35,8 @@ Like the Board says, install the LEDs so that they are off of the board. We will
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8965.JPG?itok=bp4kKBaK" width="415" />
 
-# Testing The Installation
+# Testing The Components - IR Receiver and IR LEDs
 <br/>
 
+Test Program: 
+Additional Supplies 
