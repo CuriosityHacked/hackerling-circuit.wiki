@@ -27,7 +27,7 @@ LEDs, which make their own light, should not be confused with <a href="http://si
 
 <br />
 
-Stese are the same components, with the same install advice.
+These are the same components, with the same install advice.
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8962.JPG?itok=zz0kgcuT" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8963.JPG?itok=4f_kVb3m" width="415" />
 
@@ -35,5 +35,6 @@ Like the Board says, install the LEDs so that they are off of the board. We will
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8965.JPG?itok=bp4kKBaK" width="415" />
 
-
+# Testing The Installation
+<br/>
 
