@@ -75,5 +75,9 @@ A photodetector is a general term for a sensor that detects light. Here are the 
 </div>
 </div> </div> </div>
 
+# Testing The Components
+<br/>
+
+(See the test procedure after Steps 19-20, LED IR
 
 
