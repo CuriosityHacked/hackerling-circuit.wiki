@@ -38,5 +38,21 @@ Like the Board says, install the LEDs so that they are off of the board. We will
 # Testing The Components - IR Receiver and IR LEDs
 <br/>
 
-Test Program: 
-Additional Supplies 
+Test Program: Hackerling_Shield / Overview
+
+Additional Supplies: 
+
+Remote Controls that uses IR Signal, such as a TV Remote.
+
+Cell Phone with a Camera, such as an iPhone
+
+
+
+
+IR LED are invisible to the naked eye. However, the camera on many cell phones, such as iPhones, will convert Infra-red light to a visible spectrum. While the camera is on in your phone, point the TV remote at the lens and click play, sound up, etc. While looking through the camera, you should see a fail bluish-purple glow on the IR LED on the TV remote. 
+
+Upload the Hackerling_Shield/Overview program to your Hackerling Circuit. When you press the Down button (the center button) your should hear a tone. Look at your Hackerling Circuit through the camera of your cell phone. Can you tell which IR LED the signal is being sent from? Can you edit the program to control which LED the signal is being sent through?
+
+Open the Serial Port Monitor on Arduino Program and set to 19200 Baud. Point the TV remote at the IR Receiver on your Hackerling Shield and press different buttons. You should see something in the Serial Port Monitor. What do you see and what do you think it means?
+
+Using a second Hackerling Shield with the Hackerling_Shield/Overview program downloaded to it, try to send signals between the two Hackerling Shields. What do you see in the Serial Port Monitor? Can you edit the program so you can what signals are being sent?
