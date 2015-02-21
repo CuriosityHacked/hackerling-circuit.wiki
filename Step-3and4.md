@@ -85,7 +85,7 @@ On the underside, you can bend the pins outward to hold them in place.
 ## Programing Opportunity:
 ### Blink
 
-You should be familiar with the blink program from the Arduino activities.
+You should be familiar with the blink program (preloaded example in the IDE) from the Arduino activities.
    * Load the blink program with the Arduino and see it blinking.
    * Plug the shield in. You will not see blinking on the shield, since we are now using the wrong pin!
    * Change the blinking pin from pin 13 to pin 8. Upload.
@@ -107,7 +107,6 @@ Can you make a program that
    * the LED can turn on when the accelerometer is jostled/tapped, like a security device.
    * The LED can come on when the accelerometer is held in a specific position, like flat on the table.
       * The LED could also pulse to indicate the angle of the board, so you can use it like a level.
-<img alt="" id="irc_mi" src="http://www.northerntool.com/images/product/images/258504_lg.jpg" />
 
 
 
