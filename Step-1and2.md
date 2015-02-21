@@ -35,3 +35,13 @@ These are the headers for the power and the analog inputs for the arduino. The p
 These are the headers for the normal IO pins for the arduino. These will conduct most of the digital signals from the arduino to the board.
 
 There is a 10 pin and an 8 pin segment.
+
+## Programing and testing
+
+After soldering the headers onto the Hackerling Circuit you are now able to make both a mechanical and electrical connection to an Ardiuno. 
+
+> **NB: It is important from this point on that you do not connect an Arduino to the Hackerling Circuit if you do not know what code is loaded onto it. Incorrect code could place current on pins that should not be exposed directly to voltage or cause other unintended circumstances. To protect against this, load the code onto the Arduino before connecting it to the Hackerling Circuit**
+
+> **NB: Take proper precautions when connecting the Hackerling Circuit and Arduino together. Never connect or disconnect the boards when power is being applied, either from battery or a USB connection. Both boards should be handled from their edges only and you should never touch the circuitry portions when they are powered on.**
+
+With the headers now in place, the pre-populated accelerometer can be connected to and tested. Load the [MMA8452Q_Example2](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/libraries/MMA8452Q_Example2) software onto the Arduino, disconnect the Arduino from the computer, connect the Hackerling Circuit, and reconnect to the computer. Use the Serial Monitor of the Arduino IDE and set the speed to '19200 baud'. It should connect and start showing statistics polled from the accelerometer; pick up the Hackerling Circuit board and turn it over a few time to see the numbers and descriptions change.
