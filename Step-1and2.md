@@ -35,4 +35,3 @@ These are the headers for the power and the analog inputs for the arduino. The p
 These are the headers for the normal IO pins for the arduino. These will conduct most of the digital signals from the arduino to the board.
 
 There is a 10 pin and an 8 pin segment.
-Try
