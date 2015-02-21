@@ -85,23 +85,25 @@ On the underside, you can bend the pins outward to hold them in place.
 ## Programing Opportunity:
 ### Blink
 
-You should be familiar with the blink program from the arduino activities.
-   1 Load the blink program with the arduino and see it blinking.
-   1 Plug the shield in. You will not see blinking on the sheild, since we are now using the wrong pin!
-   1 Change the blinking pin from pin 13 to pin 8. Upload.
-   1 If the LED blinks, Congratulations!
-   1 Save the new file in your folder. This is your first program that you have modified. You can further modify it by:
+You should be familiar with the blink program from the Arduino activities.
+   * Load the blink program with the Arduino and see it blinking.
+   * Plug the shield in. You will not see blinking on the shield, since we are now using the wrong pin!
+   * Change the blinking pin from pin 13 to pin 8. Upload.
+   * If the LED blinks, Congratulations!
+   * Save the new file in your folder. This is your first program that you have modified. 
+
+You can further modify it by:
    * Blinking out a pattern, like [[http://en.wikipedia.org/wiki/Morse_code][Morse Code]]
    * Blinking faster or slower.
       * How do you calculate the [[http://en.wikipedia.org/wiki/Frequency][frequency]] of the blinking?
       * How fast can the LED blink so you can still tell that it is on? This is the [[http://en.wikipedia.org/wiki/Flicker_fusion_threshold][Flicker Fusion Threshold]]. It actually depends on more than just frequency.
-      * what happens when the ON time is different than the OFF time? The ratio of ON time to ON + OFF time is called the [[http://en.wikipedia.org/wiki/Duty_cycle][duty cycle]].
+      * What happens when the ON time is different than the OFF time? The ratio of ON time to ON + OFF time is called the [[http://en.wikipedia.org/wiki/Duty_cycle][duty cycle]].
          * Hint: Try adjusting the duty cycle when the frequency is high.
+
 ### Accelerometer + LED
 
-This program needs to be built.
-
-Applications:
+Challenge: 
+Can you make a program that
    * the LED can turn on when the accelerometer is jostled/tapped, like a security device.
    * The LED can come on when the accelerometer is held in a specific position, like flat on the table.
       * The LED could also pulse to indicate the angle of the board, so you can use it like a level.
