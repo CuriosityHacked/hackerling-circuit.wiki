@@ -35,4 +35,6 @@ Just put in the two headers...
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8971.JPG?itok=UUp3sJQL" width="415" />
 
 
+## Test it!
 
+These headers provide direct access to two analog pins on the Arduino ( A0 and A1 ). To test it you will need a potentiometer. Connect the middle pin, using gator clips, of the potentiometer to A0 or A1 of the analog headers. Connect one of the outside pins to the GND of the analog headers and connect the other outside pin to the + (5 volts) leg of the servo headers. Then you can load the Arduino example program Example / 01.Basics / ReadAnalogVoltage. Change the line "int sensorValue = analogRead(A0)" to reflect your use of pin A0 or A1. Upload and connect to the Serial Monitor at speed 9600 Baud. The voltage being sent to the analog pin from 0volts to 5volts will be shown. Turn the knob.. the voltage changes!
