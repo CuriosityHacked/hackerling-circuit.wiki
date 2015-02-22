@@ -35,4 +35,5 @@ These are just headers, but this time 2 sets of right angled headers.
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8968.JPG?itok=AeViVwPN" width="415" />
 
 
-
+## Test it!
+The servo headers can be tested with on of the default Arduino example programs ( Examples / Servo / Sweep ). Note the labels on the Hackerling Circuit to connect a servo motor so that the PWM and power pins are aligned properly. On a servo the PWM or control line is often yellow, with red and brown being positive and negative, respectively. You will need to change the "myservo.attach(9)" line to reflect the pin being used. The Hackerling Circuit reserves pins 9 and 10 for the servo headers. These pins and headers can also be used for other digital I/O operations.
