@@ -94,5 +94,6 @@ Line up the LCD with the hader pins as well as the holes in the shield:
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8995.JPG?itok=WVjmPTY8" width="415" />
 
-
+## Test it!
+Show me some awesome LCD action! Load up Examples / LCD / HelloWorld. This should show you Hello World on the display. If you can't make out any text try adjusting the trim pot you just installed until the contrast of the screen is set right. This program also gives you a mini text editor, using the large potentiometer and the buttons you can enter your own test. Fantastic!
 
