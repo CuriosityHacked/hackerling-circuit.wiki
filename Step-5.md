@@ -54,7 +54,7 @@ Time to play with sound!
 ## Musical Notes
 
 What makes a sound a musical note? Is it the frequency or something else?
-   * Upload and run the program (CH_Speaker_Test)[https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_Speaker_Test]
+   * Upload and run the program [CH_Speaker_Test](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_Speaker_Test)
    * 
       * Sounds familiar, right? Notes are defined at specific frequencies.
       * We can generate those frequencies, so we can make notes!
