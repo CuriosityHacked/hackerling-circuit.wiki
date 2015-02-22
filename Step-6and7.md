@@ -70,5 +70,5 @@ Make sure the switch is tight against the board. The holes are spaced in a way t
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8906.JPG?itok=MWfB3L5P" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8909.JPG?itok=1GxaqJSj" width="415" />
 
-
-
+## Test it!
+The simple test program [CH_Switch_Test](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_Switch_Test) reads the value (on or off) of the switch twice a second and uses it to set the value of the LED pin. Flip the swith, LED goes on and off.
