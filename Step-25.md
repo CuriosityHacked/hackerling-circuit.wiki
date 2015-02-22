@@ -26,4 +26,6 @@ Nothing too special here.
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8980.JPG?itok=YRWRh-W8" width="415" />
 
 
+## Test it!
 
+This tests just like the analog headers do in Step 22. You load the Arduino example program Example / 01.Basics / ReadAnalogVoltage. Change the line "int sensorValue = analogRead(A0)" to reflect your use of pin A3, which is where the new potentiometer is connected. Upload and connect to the Serial Monitor at speed 9600 Baud. The voltage being sent to the analog pin from 0volts to 5volts will be shown. Turn the knob.. the voltage changes!
