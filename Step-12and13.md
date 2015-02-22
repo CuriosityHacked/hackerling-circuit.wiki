@@ -47,5 +47,6 @@ You may have to bend the pins in slightly, like the io expanders, to get them to
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8932.JPG?itok=hIuYSM-T" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8935.JPG?itok=XQSsOi2r" width="415" />
 
-
+## Test it!
+Since step 8 you've been adding the components that expand the capabilities of the Arduino to communicate with more I/O pins; meaning that you can control more things. Specifically, the Hackerling Circuit now has a new form of output, the LED array, and a new input, the DIP switches. Load the program [CH_ledandswitches](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_ledandswitches) to test them all. The program starts by flashing all the LEDs four times then controls the state of the LEDs based on the DIP switches. Note that the first DIP switch is reserved and doesn't control any LEDs.
 
