@@ -114,4 +114,5 @@ Make sure to put the side with the text as indicated by the arrow.
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8922.JPG?itok=iYwlDKtt" width="415" />
 
 
-
+## Test it!
+Wait until you've finished though step 13 which makes use of these IO expanders to test them all together.
