@@ -35,4 +35,5 @@ You'll have to firmly press down on the button to get it to snap into position. 
 <img alt="" height="247" src="http://www.hackersource.net/sites/default/files/styles/large/public/button3.jpeg?itok=zeiUOa-t" width="300" />
 
 
-
+## Test it!
+Load up the program [CH_buttontest](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_buttontest) and each of the four new buttons will play a different tone on the speaker.
