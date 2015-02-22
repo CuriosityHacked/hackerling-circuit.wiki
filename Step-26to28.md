@@ -69,7 +69,10 @@ A *liquid crystal display* is a special thin flat panel that can let light go th
 # Steps 26-28: LCD
 
 The last few steps. Make sure you've run all tests!
-## Step 16: (LCD pot)
+
+No really.. once you put this part in place a large portion of your previous soldering becomes inaccessible, so make extra sure that everything is working up to now. 
+
+## Step 26: (LCD pot)
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8981.JPG?itok=ZvoKG8Ej" width="415" />
 ## Step 27:
