@@ -9,9 +9,7 @@ The speaker also lets us explore frequency much deeper. Although light and sound
 
 
 # Step 5: Speaker
-## Components for this step:
 
-# [[http://www.hackersource.net/node/272][Speaker]]
 ### This Part:
 
 <a href="http://www.hackersource.net/sites/default/files/speaker.JPG" rel="gallery-relation-117" title="117"><img alt="" height="171" src="http://www.hackersource.net/sites/default/files/styles/medium/public/speaker.JPG?itok=8nzgB3js" title="" width="220" /></a>
@@ -47,21 +45,20 @@ Remove the sticker when you are done soldering.
 ## Programing Opportunity:
 
 Time to play with sound!
-## Simple Tone
-## <img alt="" height="507" src="%ATTACHURL%/piano_frequency_sm.gif" width="700" />
 
    * In the last step, we learned about frequency and how to make lights blink at different rates. It turns out, you can make sound in the same way!
    * This program will send the same signal to the light and the speaker. You can see how different frequencies look and sound.
       * In the last step, we explored how fast we could see the light blink. How fast can you hear the speaker move? (Note: rate of blinking/pulsing is a frequency, and we refer to the frequency as a quantity, so the appropriate term is "how high of a frequency can you hear?")
       * *Fun experiment:* Have a friend play notes at decreasing frequencies starting at 25kHz, and raise your hand when you hear the sound. Mark down the frequency you can hear for yourself and your friend. Now try the same for an adult. Is it significantly different? Could you make a secret communication device that only kids can hear using this knowledge? <p><img alt="" height="480" src="http://www.hackersource.net/sites/default/files/styles/large/public/keyboard-note-frequency-chart.gif?itok=EegsgKZ6" width="219" /></p>
+
 ## Musical Notes
 
 What makes a sound a musical note? Is it the frequency or something else?
-   * Upload the program *Mary*
+   * Upload and run the program (CH_Speaker_Test)[https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_Speaker_Test]
    * 
       * Sounds familiar, right? Notes are defined at specific frequencies.
       * We can generate those frequencies, so we can make notes!
-      * Using Mary as an example, try to compose some other music!
+      * Using this as an example, try to compose some other music!
       * This still does not sound like a piano... &lt;TODO: get piano chord, play against square wave chord&gt;
       * The sounds are not the same because we are generating more frequencies than just the one we thought!
          * sine waves are true waves
