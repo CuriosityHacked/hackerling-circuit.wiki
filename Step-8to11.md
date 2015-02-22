@@ -115,4 +115,4 @@ Make sure to put the side with the text as indicated by the arrow.
 
 
 ## Test it!
-Wait until you've finished though step 13 which makes use of these IO expanders to test them all together.
+Wait until you've finished though step 13 which makes use of these IO expanders to test them all together. But to test just the LED array, try loading [CH_ledarraytest](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_ledarraytest) and watch them flash around.
