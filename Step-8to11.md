@@ -94,7 +94,7 @@ The same as an LED.
 
 This is the big IC. Make sure to match up the indent!
 
-You may have to bend in the pins a little.
+You may have to bend in the pins a little. IMPORTANT! Before you solder, make sure the chip is in the correct direction and no pins are bent underneath!
 
 <img alt="" height="205" src="http://www.hackersource.net/sites/default/files/styles/large/public/step1_2_inst.jpg?itok=6aaZXO2R" width="480" />
 
@@ -105,6 +105,7 @@ You may have to bend in the pins a little.
 ## Step 10: (Another Bussed array)
 
 Install this resistor array the same as the last. Make sure to match up the arrow.
+IMPORTANT! Before you solder, make sure the chip is in the correct direction and no pins are bent underneath!
 
 <img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8924.JPG?itok=X-kZPNLo" width="415" />
 ## Step 11:
