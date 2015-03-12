@@ -26,13 +26,13 @@ First physical control input. At this point, discuss microcontroller inputs.
 
 ## This Part:
 
-<a href="http://www.hackersource.net/sites/default/files/100ohm.JPG" rel="gallery-relation-112" title="112"><img alt="" height="134" src="http://www.hackersource.net/sites/default/files/styles/medium/public/100ohm.JPG?itok=tn6KrU59" title="" width="220" /></a>
+<a href="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/100ohm.JPG" rel="gallery-relation-112" title="112"><img alt="" height="134" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/100ohm.JPG?itok=tn6KrU59" title="" width="220" /></a>
 
 This resistor is a standard 1/4 Watt through hole type. You will see these all over.
 
 ## About Resistors
 
-<img alt="" height="67" src="http://www.hackersource.net/sites/default/files/styles/small/public/resistor_symbol.png?itok=KavOsOH-" width="300" />
+<img alt="" height="67" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/resistor_https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol.png?itok=KavOsOH-" width="300" />
 
 A *resistor* is a <a href="http://en.wikipedia.org/wiki/Passivity_%28engineering%29" title="Passivity (engineering)">passive</a> <a href="http://en.wikipedia.org/wiki/Terminal_%28electronics%29" title="Terminal (electronics)">two-terminal</a> <a href="http://en.wikipedia.org/wiki/Electronic_component" title="Electronic component">electrical component</a> that implements <a href="http://en.wikipedia.org/wiki/Electrical_resistance" title="Electrical resistance">electrical resistance</a> as a circuit element.
 
@@ -47,7 +47,7 @@ Resistors are common elements of <a href="http://en.wikipedia.org/wiki/Electrica
 
 The electrical functionality of a resistor is specified by its resistance: common commercial resistors are manufactured over a range of more than nine <a href="http://en.wikipedia.org/wiki/Orders_of_magnitude" title="Orders of magnitude">orders of magnitude</a>. When specifying that resistance in an electronic design, the required precision of the resistance may require attention to the <a href="http://en.wikipedia.org/wiki/Engineering_tolerance#Electrical_component_tolerance" title="Engineering tolerance">manufacturing tolerance</a> of the chosen resistor, according to its specific application. The <a href="http://en.wikipedia.org/wiki/Temperature_coefficient" title="Temperature coefficient">temperature coefficient</a> of the resistance may also be of concern in some precision applications. Practical resistors are also specified as having a maximum <a href="http://en.wikipedia.org/wiki/Power_%28physics%29" title="Power (physics)">power</a> rating which must exceed the anticipated power dissipation of that resistor in a particular circuit: this is mainly of concern in power electronics applications. Resistors with higher power ratings are physically larger and may require <a href="http://en.wikipedia.org/wiki/Heat_sink" title="Heat sink">heat sinks</a>. In a high-voltage circuit, attention must sometimes be paid to the rated maximum working voltage of the resistor.
 
-<img alt="" height="157" src="http://www.hackersource.net/sites/default/files/styles/medium/public/resistors.jpg?itok=tZIjMAvP" width="220" />
+<img alt="" height="157" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/resistors.jpg?itok=tZIjMAvP" width="220" />
 
 ## How it works:
 
@@ -63,12 +63,12 @@ Make sure the resistor is pulled tight against the board. It is a little tight, 
 
 Bend the leads outward under the board to help lock it in position for soldering.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8902.JPG?itok=KnLMVjCI" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8904.JPG?itok=-v7rYlnE" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8902.JPG?itok=KnLMVjCI" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8904.JPG?itok=-v7rYlnE" width="415" />
 ## Step 7:
 
 Make sure the switch is tight against the board. The holes are spaced in a way to hold the part with tension. This means, however that it may be a little harder to get the part in.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8906.JPG?itok=MWfB3L5P" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8909.JPG?itok=1GxaqJSj" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8906.JPG?itok=MWfB3L5P" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8909.JPG?itok=1GxaqJSj" width="415" />
 
 ## Test it!
 The simple test program [CH_Switch_Test](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_Switch_Test) reads the value (on or off) of the switch twice a second and uses it to set the value of the LED pin. Flip the swith, LED goes on and off.

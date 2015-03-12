@@ -1,11 +1,11 @@
 # Step 19 & 20: IR LEDs
 ## This Part:
 
-<a href="http://www.hackersource.net/sites/default/files/irled.JPG" rel="gallery-relation-130" title="130"><img alt="" height="158" src="http://www.hackersource.net/sites/default/files/styles/medium/public/irled.JPG?itok=C7gwn0Lc" title="" width="220" /></a>
+<a href="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/irled.JPG" rel="gallery-relation-130" title="130"><img alt="" height="158" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/irled.JPG?itok=C7gwn0Lc" title="" width="220" /></a>
 
 ## About LEDs
 
-<img alt="" height="100" src="http://www.hackersource.net/sites/default/files/styles/small/public/led symbol_0.png?itok=wqfuU3bu" width="190" />
+<img alt="" height="100" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/led https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol_0.png?itok=wqfuU3bu" width="190" />
 
 A *light-emitting diode (LED)* is a <a href="http://simple.wikipedia.org/wiki/Semiconductor" title="Semiconductor">semiconductor</a> device that produces light from electricity. LEDs last a long time and do not break easily (compared to <a href="http://simple.wikipedia.org/wiki/Lightbulb#incandescent" title="Lightbulb">incandescent lightbulbs</a>). They can produce many different colors. They are efficient - most of the energy makes light, not heat.<sup id="cite_ref-1"> [[http://simple.wikipedia.org/wiki/Light-emitting_diode#cite_note-1][&#91;1&#93;]]</sup>
 
@@ -17,7 +17,7 @@ LEDs are used in many places. They are the green power lights on many electronic
 
 LEDs, which make their own light, should not be confused with <a href="http://simple.wikipedia.org/wiki/Liquid_crystal_display" title="Liquid crystal display">LCDs</a>, which block light.
 
-<img alt="" height="119" src="http://www.hackersource.net/sites/default/files/styles/medium/public/leds.JPG?itok=2yOSIzgS" width="220" />
+<img alt="" height="119" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/leds.JPG?itok=2yOSIzgS" width="220" />
 
 ## 
 
@@ -29,11 +29,11 @@ LEDs, which make their own light, should not be confused with <a href="http://si
 
 These are the same components, with the same install advice.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8962.JPG?itok=zz0kgcuT" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8963.JPG?itok=4f_kVb3m" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8962.JPG?itok=zz0kgcuT" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8963.JPG?itok=4f_kVb3m" width="415" />
 
 Like the Board says, install the LEDs so that they are off of the board. We will turn them so they face outward.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8965.JPG?itok=bp4kKBaK" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8965.JPG?itok=bp4kKBaK" width="415" />
 
 # Testing The Components - IR Receiver and IR LEDs
 <br/>

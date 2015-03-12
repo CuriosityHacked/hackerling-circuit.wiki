@@ -2,7 +2,7 @@
 
 ## HCstep summary
 
-<img alt="" height="481" src="http://www.hackersource.net/sites/default/files/anim_stage2_0.gif" width="600" />
+<img alt="" height="481" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/anim_stage2_0.gif" width="600" />
 
 Steps 3 and 4 are the first "actual" components you are adding to the circuit, so why use the classic LED and resistor setup?
 
@@ -20,30 +20,30 @@ Step 3:<a href="ResistorArray" target="_blank"> 330 Ohm Resistor Array</a>
 
 ## Resistor Array
 
-<img alt="" height="85" src="http://www.hackersource.net/sites/default/files/styles/small/public/resistorarray_symbol_0.jpg?itok=C3hX3vRf" width="300" />
+<img alt="" height="85" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/resistorarray_symbol_0.jpg?itok=C3hX3vRf" width="300" />
 
 A resistor array is a bunch of resistors all in one package.
 
-<img alt="" height="154" src="http://www.hackersource.net/sites/default/files/styles/medium/public/Array_resistors.png?itok=Cvn7IKID" width="220" />
+<img alt="" height="154" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/Array_resistors.png?itok=Cvn7IKID" width="220" />
 
 ## This Part:
 
-<a href="http://www.hackersource.net/sites/default/files/res_array_bus2.JPG" rel="gallery-relation-116" title="116"><img alt="" height="103" src="http://www.hackersource.net/sites/default/files/styles/medium/public/res_array_bus2.JPG?itok=e219hT2A" title="" width="220" /></a>
+<a href="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/res_array_bus2.JPG" rel="gallery-relation-116" title="116"><img alt="" height="103" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/res_array_bus2.JPG?itok=e219hT2A" title="" width="220" /></a>
 
 This resistor array is *bussed*, which means it has n-1 resistors, who all connect to the same one pin. This is helpful if you need to hook up many LEDs, each with its own resistor. In this step, we just use one resistor from the array.
 
 # 
-# Green 5mm [[http://www.hackersource.net/node/266][LED]]
+# Green 5mm LED
 
 ## This Part:
 
-<a href="http://www.hackersource.net/sites/default/files/led.JPG" rel="gallery-relation-115" title="115"><img alt="" height="96" src="http://www.hackersource.net/sites/default/files/styles/medium/public/led.JPG?itok=3kGw6cei" title="" width="220" /></a>
+<a href="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/led.JPG" rel="gallery-relation-115" title="115"><img alt="" height="96" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/led.JPG?itok=3kGw6cei" title="" width="220" /></a>
 
 This is the most commonly recognized type of LED. The LED portion is actually pretty small, and located in the middle of the plastic case.
 
 ## About LEDs
 
-<img alt="" height="100" src="http://www.hackersource.net/sites/default/files/styles/small/public/led symbol_0.png?itok=wqfuU3bu" width="190" />
+<img alt="" height="100" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/led https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol_0.png?itok=wqfuU3bu" width="190" />
 
 A *light-emitting diode (LED)* is a <a href="http://simple.wikipedia.org/wiki/Semiconductor" title="Semiconductor">semiconductor</a> device that produces light from electricity. LEDs last a long time and do not break easily (compared to <a href="http://simple.wikipedia.org/wiki/Lightbulb#incandescent" title="Lightbulb">incandescent lightbulbs</a>). They can produce many different colors. They are efficient - most of the energy makes light, not heat.<sup id="cite_ref-1"> [[http://simple.wikipedia.org/wiki/Light-emitting_diode#cite_note-1][&#91;1&#93;]]</sup>
 
@@ -55,7 +55,7 @@ LEDs are used in many places. They are the green power lights on many electronic
 
 LEDs, which make their own light, should not be confused with <a href="http://simple.wikipedia.org/wiki/Liquid_crystal_display" title="Liquid crystal display">LCDs</a>, which block light.
 
-<img alt="" height="119" src="http://www.hackersource.net/sites/default/files/styles/medium/public/leds.JPG?itok=2yOSIzgS" width="220" />
+<img alt="" height="119" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/leds.JPG?itok=2yOSIzgS" width="220" />
 
 
 
@@ -69,14 +69,14 @@ The board says where the arrow should go, in small text. Note that the arrow wil
 
 You can bend the pins on either end of the resistor array in opposite directions to prevent it from moving.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8891.JPG?itok=GgB1uQIf" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8892e.JPG?itok=dLcCPv6M" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8891.JPG?itok=GgB1uQIf" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8892e.JPG?itok=dLcCPv6M" width="415" />
 ## Step 4:
 
 Match up the flat part of the LED with the flat part of the circle. The flat part of the LED is the negative side. Put this LED all the way on the board. (Unlike the IR LEDs)
 
 On the underside, you can bend the pins outward to hold them in place.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8896.JPG?itok=MfiBXVGt" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8897.JPG?itok=GqL21t99" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8896.JPG?itok=MfiBXVGt" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8897.JPG?itok=GqL21t99" width="415" />
 
 
 

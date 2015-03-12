@@ -1,20 +1,20 @@
-# <a href="http://www.hackersource.net/node/271" title="100 Ohm Resistor Array">100 Ohm Resistor Array</a>
+#100 Ohm Resistor Array
 
 ## About Resistor Arrays
 
-<img alt="" height="85" src="http://www.hackersource.net/sites/default/files/styles/small/public/resistorarray_symbol_0.jpg?itok=C3hX3vRf" width="300" />
+<img alt="" height="85" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/resistorarray_symbol_0.jpg?itok=C3hX3vRf" width="300" />
 
 A resistor array is a bunch of resistors all in one package.
 
-<img alt="" height="154" src="http://www.hackersource.net/sites/default/files/styles/medium/public/Array_resistors.png?itok=Cvn7IKID" width="220" />
+<img alt="" height="154" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/Array_resistors.png?itok=Cvn7IKID" width="220" />
 
 <div id="quicktabs-tabpage-view__components_for_hc_step__panel_pane_4-1">
 
-# [[http://www.hackersource.net/node/264][DIP Switch]]
+# DIP Switch
 
 ## About DIP Switches
 
-<img alt="" height="100" src="http://www.hackersource.net/sites/default/files/styles/small/public/dipswitchsymbol.png?itok=xc-42DaJ" width="234" />
+<img alt="" height="100" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/dipswitchhttps://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol.png?itok=xc-42DaJ" width="234" />
 
 DIP Switches are just a bunch of switches in one package.
 
@@ -24,7 +24,7 @@ DIP switches are an alternative to <a href="http://en.wikipedia.org/wiki/Jumper_
 
 See Switch for more info.
 
-<img alt="" height="220" src="http://www.hackersource.net/sites/default/files/styles/medium/public/dipswitches.png?itok=Abuy5Mwp" width="220" />
+<img alt="" height="220" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/dipswitches.png?itok=Abuy5Mwp" width="220" />
 
 ## How it works:
 
@@ -40,12 +40,12 @@ See Switch for more info.
 
 This resistor array is isolated, so it is bi-directional in placement. Shown is an example of bending pins to hold the part in place.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8926.JPG?itok=nG3D2SrP" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8929.JPG?itok=wSul_Fco" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8926.JPG?itok=nG3D2SrP" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8929.JPG?itok=wSul_Fco" width="415" />
 ## Step 13:
 
 You may have to bend the pins in slightly, like the io expanders, to get them to fit. If you solder the dip switches in upside down it is OK, your numbers will be upside down (and backwards) but it does not matter electrically.
 
-<img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8932.JPG?itok=hIuYSM-T" width="415" /><img alt="" height="276" src="http://www.hackersource.net/sites/default/files/styles/large/public/IMG_8935.JPG?itok=XQSsOi2r" width="415" />
+<img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8932.JPG?itok=hIuYSM-T" width="415" /><img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8935.JPG?itok=XQSsOi2r" width="415" />
 
 ## Test it!
 Since step 8 you've been adding the components that expand the capabilities of the Arduino to communicate with more I/O pins; meaning that you can control more things. Specifically, the Hackerling Circuit now has a new form of output, the LED array, and a new input, the DIP switches. Load the program [CH_ledandswitches](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_ledandswitches) to test them all. The program starts by flashing all the LEDs four times then controls the state of the LEDs based on the DIP switches. Note that the first DIP switch is reserved and doesn't control any LEDs.
