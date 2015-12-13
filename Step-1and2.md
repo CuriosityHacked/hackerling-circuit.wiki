@@ -10,7 +10,7 @@ Since the Hackerling Shield comes with an Accelerometer pre-installed, you shoul
 
 **About Headers**
 
-![](https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/header_https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol.png)
+<img alt="" src="images/HCsteps/header_symbol.png"/>
 
 A *pin header* (or simply *header*) is a form of electrical connector, often associated with <a href="http://en.wikipedia.org/wiki/Insulation-displacement_connector" title="Insulation-displacement connector">ribbon cable connectors</a>. It consists of one or more rows of pins<sup id="cite_ref-1"> [[http://en.wikipedia.org/wiki/Pin_header#cite_note-1][&#91;1&#93;]]</sup> typically spaced 0.1 inches (2.54 mm) apart, but sometimes 2 millimetres (0.079 in) or 0.05 inches (1.27 mm) is used as well.
 
