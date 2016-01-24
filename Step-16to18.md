@@ -1,6 +1,6 @@
 # Steps 16-18: IR Receiver
 
-## 47 Ohm Resitor
+## 47 Ohm Resistor
 ### About Resistors
 
 <img alt="" height="67" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/resistor_https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol.png?itok=KavOsOH-" width="300" />
@@ -25,7 +25,7 @@ The electrical functionality of a resistor is specified by its resistance: commo
 Many materials are conductive, but not as conductive as copper. Also, how much current passes through a material can depend on how big the material is. Using different materials with different sizes, resistance can be altered.
 
 # 
-# .1 uF Capacitor
+# 10 uF Capacitor
 ## About Capacitors
 
 <img alt="" height="100" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/cap_https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/symbol.png?itok=y9QdLDRK" width="288" />
