@@ -82,7 +82,7 @@ Install headers to support the LCD. Also, bend down the resistor array.
 <img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8989.JPG?itok=VgNPfhNU" width="415" />
 ## Step 28:
 
-Before add ing the LCD, bend down the metal tabs in back to prevent shorts:
+Before adding the LCD, bend down the metal tabs in back to prevent shorts:
 
 <img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8982.JPG?itok=3VNd3jSq" width="415" />
 
