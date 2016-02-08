@@ -69,7 +69,7 @@ Make sure the thermistor does not crack when you bend the pins. It is supposed t
 <img alt="" height="276" src="https://github.com/CuriosityHacked/hackerling-circuit/wiki/images/HCsteps/IMG_8974.JPG?itok=L_TFel0L" width="415" />
 
 ## Test it!
-Load up [CH_potandterm](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_potandtherm) to test the thermistor. Connect with the Serial Monitor at speed 9600 Baud to see the current reading. Try touching (carefully!) or breathing on the thermistor to see the value change. There are methods and lookup tables to convert this reading into a Fahrenheit approximation.. but it's complicated. ;)
+Load up [CH_potandtherm](https://github.com/CuriosityHacked/hackerling-circuit/tree/master/software/CH_potandtherm) to test the thermistor. Connect with the Serial Monitor at speed 9600 Baud to see the current reading. Try touching (carefully!) or breathing on the thermistor to see the value change. There are methods and lookup tables to convert this reading into a Fahrenheit approximation.. but it's complicated. ;)
 Also if you haven't loaded this program before, turn the potentiometer; it controls the blink on the LED array.
 
 
