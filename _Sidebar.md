@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Circuit Description](Circuit Description)
+* [Circuit Description](Circuit-Description)
 * [Versions](Versions)
 * [Parts and Steps](Parts-and-Steps)
   * [Step 1 and 2](Step-1and2)
