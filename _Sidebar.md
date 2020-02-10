@@ -18,4 +18,4 @@
   * [Step 26 to 28](Step-26to28)
 * [Test Programs and Checklist](Checklist)
 * [Enclosure](Enclosure)
-* [Sewing the Pouch](Sewing the Pouch)
+* [Sewing the Pouch](Sewing-the-Pouch)
