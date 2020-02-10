@@ -1,10 +1,10 @@
 ## Overview
 The Hackerling circuit is an Arduino shield designed and produced as the first thing Hacker Scouts will make.  All the components should be easy to solder onto the board, and a Arduino sketch will be made that gets the scouts started.
 
-##Purpose
+## Purpose
 This board contains lots of useful electronics that can be used to teach electrical concepts as well as be used in various projects. This circuit will become a common tool in the Hacker Scout arsenal.
 
-##Components
+## Components
 The Hackerling Circuit has these cool components/features:
 
 * 4 buttons
