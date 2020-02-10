@@ -4,7 +4,7 @@
 * [Parts and Steps](Parts-and-Steps)
   * [Step 1 and 2](Step-1and2)
   * [Step 3 and 4](Step-3and4)
-  * [Step 5](Step 5)
+  * [Step 5](Step-5)
   * [Step 6 and 7](Step-6and7)
   * [Step 8 to 11](Step-8to11)
   * [Step 12 and 13](Step-12and13)
